@@ -1,0 +1,10 @@
+{
+	"id": "double-tap-guard",
+	"name": "Double-tap Guard",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Stops accidental double-taps in reading view from switching a note into edit mode on phones and tablets. Long-press or the toolbar button edits instead; desktop is unchanged.",
+	"author": "Prometheus",
+	"authorUrl": "https://prometheus-maker.github.io/",
+	"isDesktopOnly": false
+}
